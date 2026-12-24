@@ -1,0 +1,37 @@
+{
+ "full": {
+  "gflop": 5627.7,
+  "ms_shared_gpu": 147.94,
+  "mb": 2544
+ },
+ "sharp": {
+  "gflop": 2545.3,
+  "ms_shared_gpu": 67.24,
+  "mb": 1167
+ },
+ "two": {
+  "gflop": 703.5,
+  "ms_shared_gpu": 19.62,
+  "mb": 325
+ },
+ "coarse_own": {
+  "gflop": 323.5,
+  "ms_shared_gpu": 10.86,
+  "mb": 147
+ },
+ "coarse_enl": {
+  "gflop": 2545.3,
+  "ms_shared_gpu": 67.09,
+  "mb": 1167
+ },
+ "entry": {
+  "gflop": 613.7,
+  "ms_shared_gpu": 23.16,
+  "mb": 291
+ },
+ "stu": {
+  "gflop": 644.4,
+  "ms_shared_gpu": 23.6,
+  "mb": 291
+ }
+}

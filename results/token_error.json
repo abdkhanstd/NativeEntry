@@ -1,0 +1,77 @@
+{
+ "e4s": {
+  "steps": 40000,
+  "dev_token_error_100_volumes": 0.12093007564544678,
+  "hours": 0.79
+ },
+ "e4s_1": {
+  "steps": 40000,
+  "dev_token_error_100_volumes": 0.12254265695810318,
+  "hours": 0.63
+ },
+ "e4s_2": {
+  "steps": 40000,
+  "dev_token_error_100_volumes": 0.12127980589866638,
+  "hours": 0.69
+ },
+ "m24s": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.8563568592071533,
+  "hours": 0.55
+ },
+ "m24s_1": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.854016900062561,
+  "hours": 0.51
+ },
+ "m24s_2": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.8522046208381653,
+  "hours": 0.55
+ },
+ "ctfm_entry_long": {
+  "steps": 100000,
+  "dev_token_error_100_volumes": 0.07448554784059525,
+  "hours": 2.45
+ },
+ "merlin_entry_long": {
+  "steps": 75000,
+  "dev_token_error_100_volumes": 0.5492125749588013,
+  "hours": 2.33
+ },
+ "merlin_entry_cut3": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.46535393595695496,
+  "hours": 1.22
+ },
+ "genesis_entry_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.17753109335899353,
+  "hours": 0.75
+ },
+ "genesis_restorer_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.2353319376707077,
+  "hours": 1.36
+ },
+ "genesis_standalone_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.35703030228614807,
+  "hours": 1.68
+ },
+ "suprem_entry_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.24541456997394562,
+  "hours": 1.06
+ },
+ "suprem_restorer_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.4152003824710846,
+  "hours": 1.35
+ },
+ "suprem_standalone_whole": {
+  "steps": 30000,
+  "dev_token_error_100_volumes": 0.5227215886116028,
+  "hours": 1.67
+ }
+}

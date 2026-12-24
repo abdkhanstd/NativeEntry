@@ -1,0 +1,13 @@
+{
+ "written": "2026-12-24 20:04:55",
+ "rule": "cheapest depth at most 0.02 below the best agreement",
+ "agreement": {
+  "lad_4": 0.9257789777796529,
+  "lad_3": 0.9350084267492333,
+  "lad_2": 0.9497497509110693,
+  "lad_0": 0.9585233531614894,
+  "entry": 0.940281814542414
+ },
+ "choice": "lad_2",
+ "choice among cheaper depths": "lad_3"
+}

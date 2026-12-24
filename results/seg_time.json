@@ -1,0 +1,181 @@
+{
+ "size": "256,256,256",
+ "reads": {
+  "sharp:0": {
+   "MB": 5380,
+   "weights": null,
+   "ms": 416.6,
+   "ms_min": 401.8,
+   "share": 1.0,
+   "share_quartiles": [
+    1.0,
+    1.0
+   ]
+  },
+  "sharp:2": {
+   "MB": 5120,
+   "weights": null,
+   "ms": 220.6,
+   "ms_min": 213.6,
+   "share": 0.5297,
+   "share_quartiles": [
+    0.5228,
+    0.5359
+   ]
+  },
+  "own:2:0": {
+   "MB": 677,
+   "weights": null,
+   "ms": 56.2,
+   "ms_min": 50.1,
+   "share": 0.1348,
+   "share_quartiles": [
+    0.1296,
+    0.1376
+   ]
+  },
+  "up:4:4:2": {
+   "MB": 5184,
+   "weights": null,
+   "ms": 223.9,
+   "ms_min": 211.9,
+   "share": 0.5356,
+   "share_quartiles": [
+    0.5302,
+    0.5403
+   ]
+  },
+  "up:4:4:0": {
+   "MB": 5444,
+   "weights": null,
+   "ms": 416.4,
+   "ms_min": 400.5,
+   "share": 0.997,
+   "share_quartiles": [
+    0.9823,
+    1.0031
+   ]
+  },
+  "up:2:2:0": {
+   "MB": 5444,
+   "weights": null,
+   "ms": 413.1,
+   "ms_min": 396.9,
+   "share": 0.9982,
+   "share_quartiles": [
+    0.9792,
+    1.0018
+   ]
+  },
+  "entry": {
+   "MB": 490,
+   "weights": 1877376,
+   "ms": 89.0,
+   "ms_min": 83.2,
+   "share": 0.214,
+   "share_quartiles": [
+    0.2099,
+    0.2168
+   ]
+  },
+  "restL": {
+   "MB": 920,
+   "weights": 67909504,
+   "ms": 107.7,
+   "ms_min": 95.8,
+   "share": 0.2619,
+   "share_quartiles": [
+    0.2453,
+    0.2785
+   ]
+  },
+  "aloneL": {
+   "MB": 876,
+   "weights": 68086528,
+   "ms": 101.3,
+   "ms_min": 94.1,
+   "share": 0.2427,
+   "share_quartiles": [
+    0.2372,
+    0.2477
+   ]
+  },
+  "e4f": {
+   "MB": 6809,
+   "weights": 2133440,
+   "ms": 430.3,
+   "ms_min": 419.8,
+   "share": 1.0351,
+   "share_quartiles": [
+    1.0108,
+    1.0442
+   ]
+  },
+  "rest4f": {
+   "MB": 6998,
+   "weights": 68676960,
+   "ms": 408.7,
+   "ms_min": 399.5,
+   "share": 0.9867,
+   "share_quartiles": [
+    0.9706,
+    0.9954
+   ]
+  },
+  "e2f": {
+   "MB": 6812,
+   "weights": 2181824,
+   "ms": 431.1,
+   "ms_min": 414.8,
+   "share": 1.0307,
+   "share_quartiles": [
+    1.014,
+    1.0421
+   ]
+  },
+  "rest2f": {
+   "MB": 7628,
+   "weights": 51973120,
+   "ms": 459.4,
+   "ms_min": 450.4,
+   "share": 1.1034,
+   "share_quartiles": [
+    1.0892,
+    1.1201
+   ]
+  },
+  "enl4m": {
+   "MB": 5477,
+   "weights": 2095361,
+   "ms": 581.3,
+   "ms_min": 568.3,
+   "share": 1.3957,
+   "share_quartiles": [
+    1.3731,
+    1.4087
+   ]
+  },
+  "ts6_pool": {
+   "MB": 242,
+   "weights": null,
+   "ms": 68.9,
+   "ms_min": 21.5,
+   "share": 0.1616,
+   "share_quartiles": [
+    0.0913,
+    0.2412
+   ]
+  },
+  "ts3_pool": {
+   "MB": 1626,
+   "weights": null,
+   "ms": 206.3,
+   "ms_min": 182.5,
+   "share": 0.4938,
+   "share_quartiles": [
+    0.4654,
+    0.5142
+   ]
+  }
+ }
+}

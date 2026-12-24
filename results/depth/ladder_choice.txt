@@ -1,0 +1,3 @@
+2026-12-24 18:07:25 agreement with the sharp read, development scans, no labels, rule: cheapest depth at most 0.02 below the best
+CT-FM {'c_lad_5': 0.9425, 'c_lad_4': 0.9698, 'c_lad_3': 0.9711, 'c_lad_0': 0.9669} choice: c_lad_4
+Merlin {'m_lad_3_36': 0.9126, 'm_lad_3_24': 0.9177, 'm_lad_3': 0.9237, 'm_lad_0': 0.9482} choice: m_lad_0

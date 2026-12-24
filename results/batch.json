@@ -1,0 +1,176 @@
+{
+ "ctfm": {
+  "sharp": {
+   "1": {
+    "ms_scan": 43.25,
+    "peak_MB": 1280,
+    "gflop": 1661.3
+   },
+   "4": {
+    "ms_scan": 37.61,
+    "peak_MB": 5119,
+    "gflop": 1661.3
+   },
+   "8": {
+    "ms_scan": 37.46,
+    "peak_MB": 10239,
+    "gflop": 1661.3
+   }
+  },
+  "two": {
+   "1": {
+    "ms_scan": 20.22,
+    "peak_MB": 536,
+    "gflop": 678.7
+   },
+   "4": {
+    "ms_scan": 15.28,
+    "peak_MB": 2144,
+    "gflop": 678.7
+   },
+   "8": {
+    "ms_scan": 15.15,
+    "peak_MB": 4288,
+    "gflop": 678.7
+   }
+  },
+  "native": {
+   "1": {
+    "ms_scan": 11.16,
+    "peak_MB": 97,
+    "gflop": 462.4
+   },
+   "4": {
+    "ms_scan": 9.49,
+    "peak_MB": 389,
+    "gflop": 462.4
+   },
+   "8": {
+    "ms_scan": 8.4,
+    "peak_MB": 777,
+    "gflop": 462.4
+   }
+  },
+  "alone": {
+   "1": {
+    "ms_scan": 15.66,
+    "peak_MB": 162,
+    "gflop": 415.4
+   },
+   "4": {
+    "ms_scan": 13.0,
+    "peak_MB": 647,
+    "gflop": 415.4
+   },
+   "8": {
+    "ms_scan": 12.6,
+    "peak_MB": 1294,
+    "gflop": 415.4
+   }
+  },
+  "restorer": {
+   "1": {
+    "ms_scan": 20.7,
+    "peak_MB": 173,
+    "gflop": 448.6
+   },
+   "4": {
+    "ms_scan": 15.57,
+    "peak_MB": 691,
+    "gflop": 448.6
+   },
+   "8": {
+    "ms_scan": 14.78,
+    "peak_MB": 1382,
+    "gflop": 448.6
+   }
+  }
+ },
+ "merlin": {
+  "sharp": {
+   "1": {
+    "ms_scan": 41.16,
+    "peak_MB": 534,
+    "gflop": 1062.0
+   },
+   "4": {
+    "ms_scan": 37.83,
+    "peak_MB": 2137,
+    "gflop": 1062.0
+   },
+   "8": {
+    "ms_scan": 34.58,
+    "peak_MB": 4273,
+    "gflop": 1062.0
+   }
+  },
+  "two": {
+   "1": {
+    "ms_scan": 17.9,
+    "peak_MB": 149,
+    "gflop": 289.4
+   },
+   "4": {
+    "ms_scan": 12.48,
+    "peak_MB": 596,
+    "gflop": 289.4
+   },
+   "8": {
+    "ms_scan": 11.07,
+    "peak_MB": 1191,
+    "gflop": 289.4
+   }
+  },
+  "native": {
+   "1": {
+    "ms_scan": 12.81,
+    "peak_MB": 128,
+    "gflop": 302.0
+   },
+   "4": {
+    "ms_scan": 11.77,
+    "peak_MB": 512,
+    "gflop": 302.0
+   },
+   "8": {
+    "ms_scan": 10.26,
+    "peak_MB": 1023,
+    "gflop": 302.0
+   }
+  },
+  "alone": {
+   "1": {
+    "ms_scan": 11.07,
+    "peak_MB": 128,
+    "gflop": 301.5
+   },
+   "4": {
+    "ms_scan": 10.27,
+    "peak_MB": 512,
+    "gflop": 301.5
+   },
+   "8": {
+    "ms_scan": 8.99,
+    "peak_MB": 1023,
+    "gflop": 301.5
+   }
+  },
+  "restorer": {
+   "1": {
+    "ms_scan": 27.71,
+    "peak_MB": 161,
+    "gflop": 322.3
+   },
+   "4": {
+    "ms_scan": 14.61,
+    "peak_MB": 644,
+    "gflop": 322.3
+   },
+   "8": {
+    "ms_scan": 14.58,
+    "peak_MB": 1287,
+    "gflop": 322.3
+   }
+  }
+ }
+}

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.npz
+*.npy
+*.nii.gz
+*.zip
+weights/
+work/
